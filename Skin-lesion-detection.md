@@ -30,7 +30,8 @@ https://www.kaggle.com/kmader/skin-cancer-mnist-ham10000
 
 ## Classification
 
-There are 7 possible outputs from the algorithm:
+The classification service will return the most probable class of the lesion with a certainty percentage.
+There are 7 possible class outputs from the algorithm:
 
 ### nv
 Melanocytic nevi are benign neoplasms of melanocytes and appear in a myriad of variants, which all are included in our series. The variants may differ significantly from a dermatoscopic point of view.
